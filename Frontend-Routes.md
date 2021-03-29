@@ -14,7 +14,7 @@
 
 `/home`
 
-`/plant/id'
+`/plant/id`
 
 `/cart`
 
