@@ -1,1 +1,1 @@
-<img src="https://ibb.co/rZvjB10"><img src="https://i.ibb.co/vJDFNKq/databaseschema.png" alt="databaseschema" border="0"></a><br /><a target='_blank' href='https://freeonlinedice.com/'>dice generator d20</img>
+<img src="https://ibb.co/rZvjB10"><img src="https://i.ibb.co/vJDFNKq/databaseschema.png" alt="databaseschema" border="0"></img>
