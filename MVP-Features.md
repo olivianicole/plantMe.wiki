@@ -1,5 +1,6 @@
 ## 1. Listings Page
 - Displays listing's details and allows a user to add the item to their cart. 
+- Allows a user the option to favorite an item via its listing page. 
 
 ## 2. Listing CRUD
 - Allows a shop owner to create a list
@@ -19,6 +20,9 @@
 
 ## 3. Categories
 - Allows a user to sort the listings by category.
+
+## 4. Reviews
+- Users can add a review to a product they've purchased. 
 
 
 
