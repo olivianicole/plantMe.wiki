@@ -22,11 +22,11 @@
 ## `/checkout`
 - The user is able to check out the items in their cart
 
-## `/shop/id`
+## `/shop/:id`
 - Individual shop page
 
-## `/category/id`
+## `/category/:id`
 - Listings sorted by category
 
-## `/userprofile`
+## `/user/:userId`
 - A logged in user's profile page
