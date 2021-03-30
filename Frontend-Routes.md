@@ -29,4 +29,4 @@
 - Listings sorted by category
 
 ## `/user/:userId`
-- A logged in user's profile page
+- A logged in user's account page displaying personal info and shop info
