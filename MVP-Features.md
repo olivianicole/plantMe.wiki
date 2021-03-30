@@ -14,7 +14,7 @@
 
 ## Additional Features
 
-## 1. Shops
+## 1. Shop Page
 - Each shop will have its own page where the listings for that particular shop will appear
 - An authorized user can click on listings displayed on this page and will be taken to the listing's page
 
