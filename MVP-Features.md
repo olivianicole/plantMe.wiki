@@ -1,12 +1,12 @@
 ## 1. Listings
-- A listing's page displays its details and allows an authorized user to add the item to their cart. 
-- Allows an authorized user the option to favorite an item via its listing page. 
+- A listing's page displays its details and allows an authorized user to add the item to their cart
+- Allows an authorized user the option to favorite an item via its listing page
 
 ## 2. Account
-- An authorized user has the ability to view their account page which their account details and favorited listings will appear
-- An authorized user can create(own) a shop on their account page
-- After creating a shop, an authorized user can create a listing for their shop
-- The account owner can edit/delete their listing from their shop
+- An authorized user has the ability to view their account page where their account details and favorited listings will appear
+- An authorized user can create a shop on their account page
+- After creating a shop, a shop owner can create a listing for their shop
+- The shop owner can edit/delete their shop's listings
 
 ## 3. Cart/Checkout
 - An authorized user can add items to their cart
