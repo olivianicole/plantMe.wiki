@@ -1,27 +1,32 @@
-`/`
+## `/`
 - Landing page with a background image
 - Button to login/register
 - Site Description
 
-`/login`
+## `/login`
 - Login page with form
 - Demo user login button
 - Link to register page
 
-`/register`
+## `/register`
 - Sign up page with form
 - Link to login page
 
-`/home`
+## `/home`
+- Home page for logged in users
+- Explore new listings
 
-`/plant/id`
+## `/plant/id`
+- Individual plant listing
 
-`/cart`
+## `/checkout`
+- The user is able to check out the items in their cart
 
-`/checkout`
+## `/shop/id`
+- Individual shop page
 
-`/shop/id`
+## `/category/id`
+- Listings sorted by category
 
-`/category/id`
-
-`/userprofile`
+## `/userprofile`
+- A logged in user's profile page
