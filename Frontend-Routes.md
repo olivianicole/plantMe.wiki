@@ -30,3 +30,4 @@
 
 ## `/account`
 - A logged in user's account page displaying personal info and shop info
+- A logged in user can view their favorited items. 
