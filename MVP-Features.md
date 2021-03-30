@@ -1,5 +1,5 @@
 ## 1. Listings
-- A listing's page displays its details and allows a user to add the item to their cart. 
+- A listing's page displays its details and allows an authorized user to add the item to their cart. 
 - Allows an authorized user the option to favorite an item via its listing page. 
 
 ## 2. Account
