@@ -1,1 +1,1 @@
-<img src="https://ibb.co/rZvjB10"><img src="https://i.ibb.co/vJDFNKq/databaseschema.png" alt="databaseschema" border="0"></img>
+<a href="https://ibb.co/fXLdpXp"><img src="https://i.ibb.co/qDVYsDs/Screen-Shot-2021-05-10-at-2-18-35-PM.png" alt="Screen-Shot-2021-05-10-at-2-18-35-PM" border="0"></a><br /><a target='_blank' href='https://geojsonlint.com/'>json verify</a><br />
